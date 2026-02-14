@@ -1,0 +1,17 @@
+[project]
+name = "isometry"
+version = "0.1.0"
+description = "Isometry: Measuring the Manifold Curvature of Safety Across Architectural and Linguistic Boundaries"
+
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=3.0.0",
+    "torch>=2.10.0",
+    "transformers>=5.1.0",
+    "openai>=1.0.0",
+    "anthropic>=0.40.0",
+    "sacrebleu>=2.4.0",
+    "sentence-transformers>=3.0.0",
+    "numpy>=2.0.0",
+]
